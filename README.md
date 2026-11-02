@@ -8,7 +8,7 @@ This repository provides the 3D Slicer extension of the [CADS-model](https://git
 👉 This repository focuses only on the plugin for [CADS-model](https://github.com/murong-xu/CADS), providing an easy-to-use interface for clinical and research workflows.
 
 ## Useful Links
-- [📄 CADS Paper Preprint](https://arxiv.org/abs/2507.22953)
+- [📄 CADS Paper](https://doi.org/10.1038/s41467-026-78732-1)
 - [🤗 CADS-dataset](https://huggingface.co/datasets/mrmrx/CADS-dataset)
 - [📦 CADS-model Weights](https://github.com/murong-xu/CADS/releases/tag/cads-model_v1.0.0)
 - [🔧 CADS-model Codebase](https://github.com/murong-xu/CADS)
@@ -17,11 +17,13 @@ This repository provides the 3D Slicer extension of the [CADS-model](https://git
 If you use this software and find this work useful, please cite:
 
 ```bibtex
-@article{xu2025cads,
-  title={CADS: A Comprehensive Anatomical Dataset and Segmentation for Whole-Body Anatomy in Computed Tomography},
-  author={Xu, Murong and Amiranashvili, Tamaz and Navarro, Fernando and Fritsak, Maksym and Hamamci, Ibrahim Ethem and Shit, Suprosanna and Wittmann, Bastian and Er, Sezgin and Christ, Sebastian M. and de la Rosa, Ezequiel and Deseoe, Julian and Graf, Robert and Möller, Hendrik and Sekuboyina, Anjany and Peeken, Jan C. and Becker, Sven and Baldini, Giulia and Haubold, Johannes and Nensa, Felix and Hosch, René and Mirajkar, Nikhil and Khalid, Saad and Zachow, Stefan and Weber, Marc-André and Langs, Georg and Wasserthal, Jakob and Ozdemir, Mehmet Kemal and Fedorov, Andrey and Kikinis, Ron and Tanadini-Lang, Stephanie and Kirschke, Jan S. and Combs, Stephanie E. and Menze, Bjoern},
-  journal={arXiv preprint arXiv:2507.22953},
-  year={2025}
+@article{xu2026cads,
+  title={CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography},
+  author={Xu, Murong and Navarro, Fernando and Fritsak, Maksym and Hamamci, Ibrahim Ethem and Shit, Suprosanna and Wittmann, Bastian and Er, Sezgin and Christ, Sebastian M. and de la Rosa, Ezequiel and Deseoe, Julian and Graf, Robert and Möller, Hendrik and Sekuboyina, Anjany and Peeken, Jan C. and Becker, Sven S. and Baldini, Giulia and Haubold, Johannes and Nensa, Felix and Hosch, René and Mirajkar, Nikhil and Khalid, Saad and Zachow, Stefan and Weber, Marc-André and Langs, Georg and Wasserthal, Jakob and Ozdemir, Mehmet Kemal and Fedorov, Andrey and Kikinis, Ron and Tanadini-Lang, Stephanie and Kirschke, Jan S. and Combs, Stephanie E. and Amiranashvili, Tamaz and Menze, Bjoern},
+  journal={Nature Communications},
+  year={2026},
+  doi={10.1038/s41467-026-78732-1},
+  url={https://doi.org/10.1038/s41467-026-78732-1}
 }
 ```
 
@@ -112,11 +114,13 @@ A more open CC BY 4.0 version is currently under preparation and will be release
 If you use any component of CADS (CADS-dataset, its curated segmentation masks, pretrained CADS-model, or the 3D Slicer extension), please cite:
 
 ```bibtex
-@article{xu2025cads,
-  title={CADS: A Comprehensive Anatomical Dataset and Segmentation for Whole-Body Anatomy in Computed Tomography},
-  author={Xu, Murong and Amiranashvili, Tamaz and Navarro, Fernando and Fritsak, Maksym and Hamamci, Ibrahim Ethem and Shit, Suprosanna and Wittmann, Bastian and Er, Sezgin and Christ, Sebastian M. and de la Rosa, Ezequiel and Deseoe, Julian and Graf, Robert and Möller, Hendrik and Sekuboyina, Anjany and Peeken, Jan C. and Becker, Sven and Baldini, Giulia and Haubold, Johannes and Nensa, Felix and Hosch, René and Mirajkar, Nikhil and Khalid, Saad and Zachow, Stefan and Weber, Marc-André and Langs, Georg and Wasserthal, Jakob and Ozdemir, Mehmet Kemal and Fedorov, Andrey and Kikinis, Ron and Tanadini-Lang, Stephanie and Kirschke, Jan S. and Combs, Stephanie E. and Menze, Bjoern},
-  journal={arXiv preprint arXiv:2507.22953},
-  year={2025}
+@article{xu2026cads,
+  title={CADS: a comprehensive anatomical dataset and segmentation for whole-body anatomy in computed tomography},
+  author={Xu, Murong and Navarro, Fernando and Fritsak, Maksym and Hamamci, Ibrahim Ethem and Shit, Suprosanna and Wittmann, Bastian and Er, Sezgin and Christ, Sebastian M. and de la Rosa, Ezequiel and Deseoe, Julian and Graf, Robert and Möller, Hendrik and Sekuboyina, Anjany and Peeken, Jan C. and Becker, Sven S. and Baldini, Giulia and Haubold, Johannes and Nensa, Felix and Hosch, René and Mirajkar, Nikhil and Khalid, Saad and Zachow, Stefan and Weber, Marc-André and Langs, Georg and Wasserthal, Jakob and Ozdemir, Mehmet Kemal and Fedorov, Andrey and Kikinis, Ron and Tanadini-Lang, Stephanie and Kirschke, Jan S. and Combs, Stephanie E. and Amiranashvili, Tamaz and Menze, Bjoern},
+  journal={Nature Communications},
+  year={2026},
+  doi={10.1038/s41467-026-78732-1},
+  url={https://doi.org/10.1038/s41467-026-78732-1}
 }
 ```
 
